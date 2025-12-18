@@ -1,0 +1,6 @@
+# .prettierignore
+dist/
+public/
+build/
+node_modules/
+*.min.js
